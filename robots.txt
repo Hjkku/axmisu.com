@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /icons/
+Allow: /icons/icon-
+Allow: /icons/common.svg
+
+Sitemap: https://axmisu.com/sitemap.xml
